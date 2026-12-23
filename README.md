@@ -1,16 +1,12 @@
-# React + Vite
+# AnniGo Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Online grocery website for Vijayawada neighbourhoods, owned and operated by **GSR Technocraft LLP**: customer store, store partner portal, delivery partner portal and admin console in one React + Vite web app.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Full description, demo logins, order/money rules and change history: [docs/PROJECT_OVERVIEW.md](docs/PROJECT_OVERVIEW.md)**
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Everyone signs in at `#/login`: Customer `9876543210` / `user123` · Shop `9866123450` / PIN `1234` · Rider `9000011111` / `rider123` · Admin `admin@annigo.in` / `admin123`

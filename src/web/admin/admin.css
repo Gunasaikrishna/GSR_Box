@@ -1,0 +1,166 @@
+/* Admin console (src/web/admin). Desktop first, works on phones. Tokens come from src/web/ui/kit.css. */
+
+.ad-page{display:flex;flex-direction:column;min-width:0}
+.ad-flex{flex:1;min-width:0}
+.ad-ml{margin-left:12px}
+.ad-mx{margin:0 12px}
+.ad-mt{margin-top:16px}
+.ad-right{text-align:right;flex:none}
+.ad-nowrap{white-space:nowrap}
+.ad-center{display:grid;place-items:center;padding:24px 0}
+.ad-align-start{align-items:start}
+.ad-empty-line{padding:20px}
+.ad-group{letter-spacing:.05em;margin:2px 0}
+
+/* page head */
+.ad-head{align-items:center}
+.ad-head-left{display:flex;align-items:center;gap:10px;min-width:0}
+.ad-back{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:var(--text);background:#fff;border:1px solid var(--border);flex:none}
+.ad-back:hover{background:var(--primary-light);color:var(--primary)}
+.ad-head-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ad-btn-danger-outline{border-color:var(--danger)!important;color:var(--danger)!important}
+.ad-btn-danger-text{color:var(--danger)!important}
+
+/* top bar */
+.ad-top-live{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;color:var(--text2);background:var(--bg);border:1px solid var(--border);padding:6px 12px;border-radius:99px}
+.ad-top-live i{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.ad-top-live i.on{background:var(--success);box-shadow:0 0 0 3px var(--success-light)}
+
+/* panels (card with title bar) */
+.ad-panel{display:flex;flex-direction:column;min-width:0}
+.ad-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid var(--divider);flex-wrap:wrap}
+.ad-panel-head h2{font-size:.98rem}
+.ad-panel-body{padding:14px 16px}
+.ad-result{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;border-radius:var(--r-md);margin-top:10px}
+
+/* hero (dashboard + finance) */
+.ad-hero{position:relative;background:var(--primary);color:#fff;border-radius:var(--r-xl);padding:20px 22px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;overflow:hidden}
+.ad-hero::after{content:"";position:absolute;right:-60px;top:-80px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.05);pointer-events:none}
+.ad-hero-title{flex:1;min-width:200px}
+.ad-hero-stats{display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.1);border-radius:var(--r-lg);padding:12px 18px}
+.ad-hero-div{width:1px;align-self:stretch;background:rgba(255,255,255,.2)}
+.ad-hero-logo{border-radius:12px;border:1px solid rgba(255,255,255,.25);flex:none;position:relative;z-index:1}
+
+/* KPI row: 6 across on wide screens */
+.ad-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:16px}
+.ad-kpis .ag-stat{min-width:0}
+@media(max-width:1180px){.ad-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.ad-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+
+/* chart + side panel */
+.ad-split{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px;align-items:stretch}
+@media(max-width:1000px){.ad-split{grid-template-columns:1fr}}
+.ad-cat-row{display:flex;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+.ad-cat-row>div{flex:1;min-width:0}
+
+/* list rows inside panels */
+.ad-feed-row,.ad-alert-row{display:flex;align-items:center;gap:12px;padding:12px 16px;width:100%;text-align:left;border-bottom:1px solid var(--divider)}
+.ad-feed-row:last-child,.ad-alert-row:last-child{border-bottom:0}
+.ad-feed-row:hover,.ad-alert-row:hover{background:var(--primary-soft)}
+.ad-alert-icon{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
+
+/* toolbar: search + chips */
+.ad-toolbar{display:flex;align-items:center;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+.ad-toolbar>.ag-field{flex:1 1 300px;max-width:460px}
+.ad-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.ad-chips::-webkit-scrollbar{display:none}
+@media(max-width:640px){.ad-toolbar>.ag-field{max-width:none;flex-basis:100%}}
+
+/* tables: sticky header, row hover, scroll sideways on small screens */
+.ad-table-wrap{background:#fff;border:1px solid var(--divider);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:auto;max-height:calc(100vh - 250px)}
+.ad-table{width:100%;border-collapse:separate;border-spacing:0;font-size:.85rem}
+.ad-table th{position:sticky;top:0;z-index:1;background:var(--primary-soft);text-align:left;font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);padding:10px 12px;border-bottom:1px solid var(--border);white-space:nowrap}
+.ad-table td{padding:10px 12px;border-bottom:1px solid var(--divider);vertical-align:middle}
+.ad-table tbody tr:last-child td{border-bottom:0}
+.ad-table tbody tr{transition:background .12s}
+.ad-table tbody tr:hover{background:var(--primary-soft)}
+.ad-table tbody tr[tabindex]{cursor:pointer}
+.ad-table tbody tr[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.ad-table .ad-num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ad-table td .ad-actions{flex-wrap:nowrap}
+.ad-cell-main{min-width:0;max-width:240px}
+
+/* order cards (phones) */
+.ad-order-meta{margin:10px 0;padding:8px 0;border-top:1px solid var(--divider);border-bottom:1px solid var(--divider);display:flex;flex-direction:column;gap:4px}
+
+/* order detail: two columns */
+.ad-detail{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:1000px){.ad-detail{grid-template-columns:1fr}}
+.ad-party{padding:2px 0}
+.ad-party-icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
+.ad-item{margin:6px 0}
+.ad-panel-body .ag-divider{margin:10px 0}
+
+/* partners */
+.ad-face{position:relative;display:inline-flex;flex:none}
+.ad-face i{position:absolute;right:-1px;bottom:-1px;width:12px;height:12px;border-radius:50%;border:2px solid #fff}
+.ad-doc{margin:8px 0}
+
+/* finance */
+.ad-fin-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px}
+@media(max-width:900px){.ad-fin-top{grid-template-columns:1fr}}
+.ad-fin-hero{flex-direction:column;align-items:stretch;gap:10px}
+.ad-fin-hero-row{display:flex;gap:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25)}
+.ad-fin-hero-row>div{flex:1;min-width:0}
+.ad-fin-links{gap:14px}
+.ad-link-card{display:flex;align-items:center;gap:12px;flex:1}
+.ad-link-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none}
+.ad-cmp{width:100%;border-collapse:collapse;font-size:.88rem}
+.ad-cmp th,.ad-cmp td{padding:9px 6px;border-top:1px solid var(--divider);text-align:center}
+.ad-cmp thead th,.ad-cmp thead td{border-top:0}
+.ad-cmp tbody th{text-align:left;font-weight:400;color:var(--text2);width:42%}
+.ad-flow{display:flex;gap:12px}
+.ad-flow-rail{display:flex;flex-direction:column;align-items:center;width:34px;flex:none}
+.ad-flow-dot{width:32px;height:32px;border-radius:50%;background:var(--primary-light);color:var(--primary);display:grid;place-items:center;flex:none}
+.ad-flow-line{width:2px;flex:1;min-height:14px;background:var(--primary-light);margin:2px 0}
+.ad-flow-body{flex:1;padding-bottom:14px}
+.ad-cta{margin-top:18px;display:flex;align-items:center;gap:10px;background:var(--accent);color:var(--on-accent);padding:16px 18px;border-radius:var(--r-lg);font-weight:600;font-size:.95rem;text-align:left}
+.ad-cta span{flex:1}
+.ad-cta:hover{filter:brightness(1.04)}
+
+/* pricing */
+.ad-pricing-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(320px,1fr);gap:14px;align-items:start}
+.ad-preview{position:sticky;top:80px}
+.ad-preview .ad-panel{border:1.5px solid var(--primary-light)}
+@media(max-width:1000px){
+  .ad-pricing-grid{grid-template-columns:1fr}
+  .ad-preview{position:static;order:-1}
+}
+.ad-field{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--divider)}
+.ad-field:first-child{border-top:0;padding-top:0}
+.ad-field label{cursor:pointer}
+.ad-stepper{display:flex;align-items:center;gap:6px;flex:none}
+.ad-stepper button{width:30px;height:30px;border-radius:50%;background:var(--primary-light);color:var(--primary);display:grid;place-items:center}
+.ad-stepper button:hover{background:var(--primary);color:#fff}
+.ad-value{display:flex;align-items:center;justify-content:center;gap:2px;min-width:74px;height:36px;border:1px solid var(--border);border-radius:var(--r-sm);padding:0 8px;color:var(--muted);font-size:.78rem}
+.ad-value:focus-within{border-color:var(--primary)}
+.ad-value input{width:44px;border:0;outline:0;text-align:center;font-weight:600;font-size:.9rem;color:var(--text);background:transparent}
+.ad-calc{display:flex;gap:10px}
+.ad-calc label{flex:1;background:var(--bg);border-radius:var(--r-md);padding:8px 12px 4px;border:1px solid transparent}
+.ad-calc label:focus-within{border-color:var(--primary)}
+.ad-calc input{width:100%;border:0;outline:0;background:transparent;font-weight:600;font-size:1.05rem;padding:2px 0 4px}
+
+/* sticky action bar (pricing save, payouts pay all) */
+.ad-savebar{position:sticky;bottom:0;z-index:5;display:flex;align-items:center;gap:12px;margin-top:16px;background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:12px 16px;box-shadow:0 -6px 24px rgba(11,40,30,.08)}
+@media(max-width:860px){.ad-savebar{bottom:calc(70px + env(safe-area-inset-bottom))}}
+
+/* payouts */
+.ad-breakup{margin-top:10px;padding-top:6px;border-top:1px solid var(--divider)}
+
+/* phones */
+@media(max-width:640px){
+  .ad-hero{padding:16px;gap:14px}
+  .ad-hero-stats{width:100%}
+  .ad-hero-stats>div{flex:1}
+  .ad-hero-logo{position:absolute;right:16px;top:16px}
+  .ad-panel-head{padding:12px 14px}
+  .ad-panel-body{padding:12px 14px}
+  .ad-detail .ad-head-right{width:100%}
+}
+
+/* one-line text with ellipsis inside table cells */
+.ad-ell{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
+.ad-cell-main .ad-ell{max-width:240px}
+
+/* own stacking layer for screen sheets, below the shared Alert dialogs */
+.ad-layer{position:relative;z-index:99}
