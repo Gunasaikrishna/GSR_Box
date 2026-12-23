@@ -1,0 +1,2400 @@
+{
+ "appConfig": {
+  "app_name": "AnniGo",
+  "tagline": "Everything you need, delivered",
+  "razorpay_key_id": "rzp_test_mock",
+  "razorpay_mock_mode": true,
+  "support_phone": null,
+  "min_app_version": "1.0.0",
+  "service_categories": [
+   {
+    "id": 1,
+    "code": "grocery",
+    "name": "Grocery",
+    "tagline": "Fresh groceries in minutes",
+    "icon_url": null,
+    "color_hex": "#2E7D32",
+    "sort_order": 1
+   },
+   {
+    "id": 2,
+    "code": "restaurant",
+    "name": "Restaurants",
+    "tagline": "Your favourite food, delivered hot",
+    "icon_url": null,
+    "color_hex": "#E65100",
+    "sort_order": 2
+   },
+   {
+    "id": 3,
+    "code": "fashion",
+    "name": "Fashion",
+    "tagline": "Trendy clothing at your doorstep",
+    "icon_url": null,
+    "color_hex": "#6A1B9A",
+    "sort_order": 3
+   }
+  ],
+  "gst_percent": {
+   "grocery": 18.0,
+   "restaurant": 18.0,
+   "fashion": 18.0
+  },
+  "cod": {
+   "enabled": true,
+   "limit": 2000
+  },
+  "company_upi": {
+   "vpa": "annigo@upi",
+   "name": "AnniGo Pvt Ltd"
+  },
+  "cash_limit": 3000.0,
+  "otp_length": 4,
+  "dispatch_offer_timeout_seconds": 30
+ },
+ "login": {
+  "token_type": "bearer",
+  "expires_in": 86400,
+  "role": "customer",
+  "profile": {
+   "id": 1,
+   "phone": "9876543210",
+   "name": "Demo Customer",
+   "email": "customer@example.com",
+   "avatar_url": null,
+   "created_at": "2026-12-22T22:44:34.235808+05:30",
+   "is_new_user": false
+  }
+ },
+ "me": {
+  "id": 1,
+  "phone": "9876543210",
+  "name": "Demo Customer",
+  "email": "customer@example.com",
+  "avatar_url": null,
+  "created_at": "2026-12-22T22:44:34.235808+05:30"
+ },
+ "stats": {
+  "orders_delivered": 5,
+  "total_spent": 3371.96,
+  "total_saved": 0.0,
+  "total_items": 13
+ },
+ "addresses": [
+  {
+   "label": "Home",
+   "contact_name": "Demo Customer",
+   "address_line": "Flat 301, Lake View Apartments",
+   "area": "Somajiguda",
+   "landmark": null,
+   "city": "Hyderabad",
+   "state": null,
+   "pincode": "500082",
+   "latitude": 17.4239,
+   "longitude": 78.4612,
+   "is_default": true,
+   "id": 1
+  }
+ ],
+ "home": {
+  "greeting_name": "Demo Customer",
+  "service_categories": [
+   {
+    "id": 1,
+    "code": "grocery",
+    "name": "Grocery",
+    "tagline": "Fresh groceries in minutes",
+    "icon_url": null,
+    "color_hex": "#2E7D32",
+    "sort_order": 1
+   },
+   {
+    "id": 2,
+    "code": "restaurant",
+    "name": "Restaurants",
+    "tagline": "Your favourite food, delivered hot",
+    "icon_url": null,
+    "color_hex": "#E65100",
+    "sort_order": 2
+   },
+   {
+    "id": 3,
+    "code": "fashion",
+    "name": "Fashion",
+    "tagline": "Trendy clothing at your doorstep",
+    "icon_url": null,
+    "color_hex": "#6A1B9A",
+    "sort_order": 3
+   }
+  ],
+  "banners": [
+   {
+    "id": 1,
+    "title": "Flat 50% OFF",
+    "subtitle": "On your first order",
+    "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=70",
+    "service_type": null,
+    "target_vendor_id": null,
+    "deep_link": null
+   },
+   {
+    "id": 2,
+    "title": "Fresh Veggies",
+    "subtitle": "Farm fresh in 15 mins",
+    "image_url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=70",
+    "service_type": "grocery",
+    "target_vendor_id": null,
+    "deep_link": null
+   },
+   {
+    "id": 3,
+    "title": "Biryani Fest",
+    "subtitle": "Up to ₹100 off",
+    "image_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=70",
+    "service_type": "restaurant",
+    "target_vendor_id": null,
+    "deep_link": null
+   },
+   {
+    "id": 4,
+    "title": "End of Season Sale",
+    "subtitle": "Min 40% off",
+    "image_url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=70",
+    "service_type": "fashion",
+    "target_vendor_id": null,
+    "deep_link": null
+   }
+  ],
+  "shelves": {
+   "grocery": [
+    {
+     "key": "Beverages",
+     "emoji": "🧃",
+     "store_count": 1
+    },
+    {
+     "key": "Dairy",
+     "emoji": "🥛",
+     "store_count": 1
+    },
+    {
+     "key": "Fruits",
+     "emoji": "🍎",
+     "store_count": 1
+    },
+    {
+     "key": "Snacks",
+     "emoji": "🥨",
+     "store_count": 1
+    },
+    {
+     "key": "Staples",
+     "emoji": "🌾",
+     "store_count": 1
+    }
+   ],
+   "restaurant": [
+    {
+     "key": "Biryani",
+     "emoji": "🍛",
+     "store_count": 1
+    },
+    {
+     "key": "Hyderabadi",
+     "emoji": "🍛",
+     "store_count": 1
+    },
+    {
+     "key": "Mughlai",
+     "emoji": "🍗",
+     "store_count": 1
+    },
+    {
+     "key": "North Indian",
+     "emoji": "🍲",
+     "store_count": 1
+    },
+    {
+     "key": "South Indian",
+     "emoji": "🥞",
+     "store_count": 1
+    }
+   ],
+   "fashion": [
+    {
+     "key": "Ethnic",
+     "emoji": "🥻",
+     "store_count": 1
+    },
+    {
+     "key": "Kids",
+     "emoji": "🧸",
+     "store_count": 1
+    },
+    {
+     "key": "Men",
+     "emoji": "👔",
+     "store_count": 1
+    },
+    {
+     "key": "Women",
+     "emoji": "👗",
+     "store_count": 1
+    }
+   ]
+  },
+  "store_counts": {
+   "grocery": {
+    "stores": 2,
+    "open": 2
+   },
+   "restaurant": {
+    "stores": 2,
+    "open": 2
+   },
+   "fashion": {
+    "stores": 2,
+    "open": 2
+   }
+  },
+  "active_orders": [],
+  "nearby": {
+   "grocery": [
+    {
+     "id": 2,
+     "code": "VEN1002",
+     "business_name": "FreshMart Supermarket",
+     "service_type": "grocery",
+     "description": "Fruits, vegetables, dairy & daily essentials",
+     "cuisines": [
+      "Fruits",
+      "Dairy",
+      "Staples"
+     ],
+     "logo_url": null,
+     "banner_url": null,
+     "emoji": "🛒",
+     "color_hex": "#DFF3E6",
+     "price_for_two": null,
+     "address_line": "Road No 12",
+     "area": "Banjara Hills",
+     "city": "Hyderabad",
+     "latitude": 17.4126,
+     "longitude": 78.4482,
+     "is_open": true,
+     "is_pure_veg": false,
+     "rating_avg": 4.3,
+     "rating_count": 120,
+     "min_order_amount": 99.0,
+     "distance_km": 1.87,
+     "eta_minutes": 20,
+     "delivery_fee": 20.0,
+     "offer_text": "Free delivery above ₹399"
+    },
+    {
+     "id": 5,
+     "code": "VEN1005",
+     "business_name": "Daily Basket",
+     "service_type": "grocery",
+     "description": "Neighbourhood kirana with fast delivery",
+     "cuisines": [
+      "Snacks",
+      "Beverages"
+     ],
+     "logo_url": null,
+     "banner_url": null,
+     "emoji": "🧺",
+     "color_hex": "#E8F3E2",
+     "price_for_two": null,
+     "address_line": "Madhapur Main Road",
+     "area": "Madhapur",
+     "city": "Hyderabad",
+     "latitude": 17.4483,
+     "longitude": 78.3915,
+     "is_open": true,
+     "is_pure_veg": false,
+     "rating_avg": 4.3,
+     "rating_count": 120,
+     "min_order_amount": 0.0,
+     "distance_km": 7.88,
+     "eta_minutes": 36,
+     "delivery_fee": 44.4,
+     "offer_text": "Free delivery above ₹399"
+    }
+   ],
+   "restaurant": [
+    {
+     "id": 4,
+     "code": "VEN1004",
+     "business_name": "Spice Hub Pure Veg",
+     "service_type": "restaurant",
+     "description": "South & North Indian vegetarian",
+     "cuisines": [
+      "South Indian",
+      "North Indian"
+     ],
+     "logo_url": null,
+     "banner_url": null,
+     "emoji": "🥞",
+     "color_hex": "#FFF1C9",
+     "price_for_two": 300,
+     "address_line": "Ameerpet X Roads",
+     "area": "Ameerpet",
+     "city": "Hyderabad",
+     "latitude": 17.4375,
+     "longitude": 78.4482,
+     "is_open": true,
+     "is_pure_veg": true,
+     "rating_avg": 4.3,
+     "rating_count": 120,
+     "min_order_amount": 0.0,
+     "distance_km": 2.05,
+     "eta_minutes": 26,
+     "delivery_fee": 25.0,
+     "offer_text": null
+    },
+    {
+     "id": 1,
+     "code": "VEN1001",
+     "business_name": "Paradise Biryani House",
+     "service_type": "restaurant",
+     "description": "Legendary Hyderabadi dum biryani",
+     "cuisines": [
+      "Biryani",
+      "Hyderabadi",
+      "Mughlai"
+     ],
+     "logo_url": null,
+     "banner_url": null,
+     "emoji": "🍛",
+     "color_hex": "#FDE8D7",
+     "price_for_two": 500,
+     "address_line": "Paradise Circle, SD Road",
+     "area": "Secunderabad",
+     "city": "Hyderabad",
+     "latitude": 17.4435,
+     "longitude": 78.4867,
+     "is_open": true,
+     "is_pure_veg": false,
+     "rating_avg": 4.3,
+     "rating_count": 121,
+     "min_order_amount": 149.0,
+     "distance_km": 3.47,
+     "eta_minutes": 35,
+     "delivery_fee": 27.82,
+     "offer_text": "20% OFF up to ₹80"
+    }
+   ],
+   "fashion": [
+    {
+     "id": 3,
+     "code": "VEN1003",
+     "business_name": "Trend Zone Fashion",
+     "service_type": "fashion",
+     "description": "Men & women casual wear",
+     "cuisines": [
+      "Men",
+      "Women"
+     ],
+     "logo_url": null,
+     "banner_url": null,
+     "emoji": "👕",
+     "color_hex": "#FBE4EF",
+     "price_for_two": null,
+     "address_line": "Road No 36, Check Post",
+     "area": "Jubilee Hills",
+     "city": "Hyderabad",
+     "latitude": 17.4295,
+     "longitude": 78.4128,
+     "is_open": true,
+     "is_pure_veg": false,
+     "rating_avg": 4.3,
+     "rating_count": 120,
+     "min_order_amount": 0.0,
+     "distance_km": 5.17,
+     "eta_minutes": 35,
+     "delivery_fee": 43.02,
+     "offer_text": "Min 30% off"
+    },
+    {
+     "id": 6,
+     "code": "VEN1006",
+     "business_name": "Style Loft",
+     "service_type": "fashion",
+     "description": "Ethnic & party wear",
+     "cuisines": [
+      "Ethnic",
+      "Kids"
+     ],
+     "logo_url": null,
+     "banner_url": null,
+     "emoji": "🛍️",
+     "color_hex": "#F1EBFE",
+     "price_for_two": null,
+     "address_line": "KPHB Colony",
+     "area": "Kukatpally",
+     "city": "Hyderabad",
+     "latitude": 17.4849,
+     "longitude": 78.4138,
+     "is_open": true,
+     "is_pure_veg": false,
+     "rating_avg": 4.3,
+     "rating_count": 120,
+     "min_order_amount": 0.0,
+     "distance_km": 8.44,
+     "eta_minutes": 50,
+     "delivery_fee": 62.64,
+     "offer_text": "Free delivery above ₹799"
+    }
+   ]
+  }
+ },
+ "shopDetails": {
+  "1": {
+   "shop": {
+    "id": 1,
+    "code": "VEN1001",
+    "business_name": "Paradise Biryani House",
+    "service_type": "restaurant",
+    "emoji": "🍛",
+    "color_hex": "#FDE8D7",
+    "area": "Secunderabad",
+    "offer_text": "20% OFF up to ₹80",
+    "price_for_two": 500,
+    "city": "Hyderabad",
+    "description": "Legendary Hyderabadi dum biryani",
+    "cuisines": [
+     "Biryani",
+     "Hyderabadi",
+     "Mughlai"
+    ],
+    "logo_url": null,
+    "banner_url": null,
+    "address_line": "Paradise Circle, SD Road",
+    "latitude": 17.4435,
+    "longitude": 78.4867,
+    "is_open": true,
+    "is_pure_veg": false,
+    "rating_avg": 4.3,
+    "rating_count": 121,
+    "opening_time": "11:00:00",
+    "closing_time": "23:00:00",
+    "min_order_amount": 149.0,
+    "distance_km": 3.47,
+    "eta_minutes": 35,
+    "delivery_fee": 27.82
+   },
+   "coupons": [
+    {
+     "id": 1,
+     "code": "WELCOME50",
+     "description": "50% off up to ₹100 on first order",
+     "discount_type": "percent",
+     "discount_value": 50.0,
+     "max_discount": 100.0,
+     "min_order_amount": 149.0,
+     "service_type": null,
+     "vendor_id": null,
+     "valid_to": null
+    }
+   ],
+   "sections": [
+    {
+     "category_id": 1,
+     "category_name": "Biryani",
+     "products": [
+      {
+       "id": 1,
+       "vendor_id": 1,
+       "category_id": 1,
+       "category_name": "Biryani",
+       "name": "Chicken Dum Biryani",
+       "description": "Chicken Dum Biryani from Paradise Biryani House",
+       "image_url": null,
+       "emoji": "🍗",
+       "images": null,
+       "selling_price": 308.0,
+       "mrp": 350.0,
+       "unit": "1 plate",
+       "is_veg": false,
+       "variants": null,
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": null,
+       "is_available": true
+      },
+      {
+       "id": 2,
+       "vendor_id": 1,
+       "category_id": 1,
+       "category_name": "Biryani",
+       "name": "Mutton Biryani",
+       "description": "Mutton Biryani from Paradise Biryani House",
+       "image_url": null,
+       "emoji": "🍖",
+       "images": null,
+       "selling_price": 396.0,
+       "mrp": 450.0,
+       "unit": "1 plate",
+       "is_veg": false,
+       "variants": null,
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": null,
+       "is_available": true
+      },
+      {
+       "id": 3,
+       "vendor_id": 1,
+       "category_id": 1,
+       "category_name": "Biryani",
+       "name": "Veg Biryani",
+       "description": "Veg Biryani from Paradise Biryani House",
+       "image_url": null,
+       "emoji": "🍛",
+       "images": null,
+       "selling_price": 231.0,
+       "mrp": 262.0,
+       "unit": "1 plate",
+       "is_veg": true,
+       "variants": null,
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": null,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 2,
+     "category_name": "Starters",
+     "products": [
+      {
+       "id": 4,
+       "vendor_id": 1,
+       "category_id": 2,
+       "category_name": "Starters",
+       "name": "Chicken 65",
+       "description": "Chicken 65 from Paradise Biryani House",
+       "image_url": null,
+       "emoji": "🍗",
+       "images": null,
+       "selling_price": 264.0,
+       "mrp": 300.0,
+       "unit": "8 pcs",
+       "is_veg": false,
+       "variants": null,
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": null,
+       "is_available": true
+      },
+      {
+       "id": 5,
+       "vendor_id": 1,
+       "category_id": 2,
+       "category_name": "Starters",
+       "name": "Paneer Tikka",
+       "description": "Paneer Tikka from Paradise Biryani House",
+       "image_url": null,
+       "emoji": "🧀",
+       "images": null,
+       "selling_price": 242.0,
+       "mrp": 275.0,
+       "unit": "6 pcs",
+       "is_veg": true,
+       "variants": null,
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": null,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 3,
+     "category_name": "Desserts",
+     "products": [
+      {
+       "id": 6,
+       "vendor_id": 1,
+       "category_id": 3,
+       "category_name": "Desserts",
+       "name": "Double Ka Meetha",
+       "description": "Double Ka Meetha from Paradise Biryani House",
+       "image_url": null,
+       "emoji": "🍮",
+       "images": null,
+       "selling_price": 99.0,
+       "mrp": 112.0,
+       "unit": "1 cup",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": null,
+       "is_available": true
+      }
+     ]
+    }
+   ]
+  },
+  "2": {
+   "shop": {
+    "id": 2,
+    "code": "VEN1002",
+    "business_name": "FreshMart Supermarket",
+    "service_type": "grocery",
+    "emoji": "🛒",
+    "color_hex": "#DFF3E6",
+    "area": "Banjara Hills",
+    "offer_text": "Free delivery above ₹399",
+    "price_for_two": null,
+    "city": "Hyderabad",
+    "description": "Fruits, vegetables, dairy & daily essentials",
+    "cuisines": [
+     "Fruits",
+     "Dairy",
+     "Staples"
+    ],
+    "logo_url": null,
+    "banner_url": null,
+    "address_line": "Road No 12",
+    "latitude": 17.4126,
+    "longitude": 78.4482,
+    "is_open": true,
+    "is_pure_veg": false,
+    "rating_avg": 4.3,
+    "rating_count": 120,
+    "opening_time": null,
+    "closing_time": null,
+    "min_order_amount": 99.0,
+    "distance_km": 1.87,
+    "eta_minutes": 20,
+    "delivery_fee": 20.0
+   },
+   "coupons": [
+    {
+     "id": 1,
+     "code": "WELCOME50",
+     "description": "50% off up to ₹100 on first order",
+     "discount_type": "percent",
+     "discount_value": 50.0,
+     "max_discount": 100.0,
+     "min_order_amount": 149.0,
+     "service_type": null,
+     "vendor_id": null,
+     "valid_to": null
+    },
+    {
+     "id": 2,
+     "code": "FRESH20",
+     "description": "₹20 off on grocery above ₹299",
+     "discount_type": "flat",
+     "discount_value": 20.0,
+     "max_discount": null,
+     "min_order_amount": 299.0,
+     "service_type": "grocery",
+     "vendor_id": null,
+     "valid_to": null
+    }
+   ],
+   "sections": [
+    {
+     "category_id": 4,
+     "category_name": "Fruits & Vegetables",
+     "products": [
+      {
+       "id": 10,
+       "vendor_id": 2,
+       "category_id": 4,
+       "category_name": "Fruits & Vegetables",
+       "name": "Apple Shimla",
+       "description": "Apple Shimla from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🍎",
+       "images": null,
+       "selling_price": 173.0,
+       "mrp": 200.0,
+       "unit": "1 kg",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 93,
+       "is_available": true
+      },
+      {
+       "id": 7,
+       "vendor_id": 2,
+       "category_id": 4,
+       "category_name": "Fruits & Vegetables",
+       "name": "Banana Robusta",
+       "description": "Banana Robusta from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🍌",
+       "images": null,
+       "selling_price": 49.0,
+       "mrp": 56.0,
+       "unit": "1 dozen",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 9,
+       "vendor_id": 2,
+       "category_id": 4,
+       "category_name": "Fruits & Vegetables",
+       "name": "Onion",
+       "description": "Onion from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🧅",
+       "images": null,
+       "selling_price": 38.0,
+       "mrp": 44.0,
+       "unit": "1 kg",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 8,
+       "vendor_id": 2,
+       "category_id": 4,
+       "category_name": "Fruits & Vegetables",
+       "name": "Tomato",
+       "description": "Tomato from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🍅",
+       "images": null,
+       "selling_price": 30.0,
+       "mrp": 35.0,
+       "unit": "1 kg",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 5,
+     "category_name": "Dairy & Bakery",
+     "products": [
+      {
+       "id": 11,
+       "vendor_id": 2,
+       "category_id": 5,
+       "category_name": "Dairy & Bakery",
+       "name": "Amul Taaza Milk",
+       "description": "Amul Taaza Milk from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🥛",
+       "images": null,
+       "selling_price": 29.0,
+       "mrp": 34.0,
+       "unit": "500 ml",
+       "is_veg": null,
+       "variants": null,
+       "tags": [],
+       "stock_qty": 98,
+       "is_available": true
+      },
+      {
+       "id": 12,
+       "vendor_id": 2,
+       "category_id": 5,
+       "category_name": "Dairy & Bakery",
+       "name": "Brown Bread",
+       "description": "Brown Bread from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🍞",
+       "images": null,
+       "selling_price": 49.0,
+       "mrp": 56.0,
+       "unit": "400 g",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 13,
+       "vendor_id": 2,
+       "category_id": 5,
+       "category_name": "Dairy & Bakery",
+       "name": "Paneer",
+       "description": "Paneer from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🧀",
+       "images": null,
+       "selling_price": 97.0,
+       "mrp": 112.0,
+       "unit": "200 g",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 6,
+     "category_name": "Staples",
+     "products": [
+      {
+       "id": 14,
+       "vendor_id": 2,
+       "category_id": 6,
+       "category_name": "Staples",
+       "name": "Basmati Rice",
+       "description": "Basmati Rice from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🍚",
+       "images": null,
+       "selling_price": 130.0,
+       "mrp": 150.0,
+       "unit": "1 kg",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 16,
+       "vendor_id": 2,
+       "category_id": 6,
+       "category_name": "Staples",
+       "name": "Sunflower Oil",
+       "description": "Sunflower Oil from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🫙",
+       "images": null,
+       "selling_price": 167.0,
+       "mrp": 194.0,
+       "unit": "1 L",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 15,
+       "vendor_id": 2,
+       "category_id": 6,
+       "category_name": "Staples",
+       "name": "Toor Dal",
+       "description": "Toor Dal from FreshMart Supermarket",
+       "image_url": null,
+       "emoji": "🫘",
+       "images": null,
+       "selling_price": 162.0,
+       "mrp": 188.0,
+       "unit": "1 kg",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    }
+   ]
+  },
+  "3": {
+   "shop": {
+    "id": 3,
+    "code": "VEN1003",
+    "business_name": "Trend Zone Fashion",
+    "service_type": "fashion",
+    "emoji": "👕",
+    "color_hex": "#FBE4EF",
+    "area": "Jubilee Hills",
+    "offer_text": "Min 30% off",
+    "price_for_two": null,
+    "city": "Hyderabad",
+    "description": "Men & women casual wear",
+    "cuisines": [
+     "Men",
+     "Women"
+    ],
+    "logo_url": null,
+    "banner_url": null,
+    "address_line": "Road No 36, Check Post",
+    "latitude": 17.4295,
+    "longitude": 78.4128,
+    "is_open": true,
+    "is_pure_veg": false,
+    "rating_avg": 4.3,
+    "rating_count": 120,
+    "opening_time": null,
+    "closing_time": null,
+    "min_order_amount": 0.0,
+    "distance_km": 5.17,
+    "eta_minutes": 35,
+    "delivery_fee": 43.02
+   },
+   "coupons": [
+    {
+     "id": 1,
+     "code": "WELCOME50",
+     "description": "50% off up to ₹100 on first order",
+     "discount_type": "percent",
+     "discount_value": 50.0,
+     "max_discount": 100.0,
+     "min_order_amount": 149.0,
+     "service_type": null,
+     "vendor_id": null,
+     "valid_to": null
+    },
+    {
+     "id": 3,
+     "code": "STYLE10",
+     "description": "10% off fashion up to ₹200",
+     "discount_type": "percent",
+     "discount_value": 10.0,
+     "max_discount": 200.0,
+     "min_order_amount": 499.0,
+     "service_type": "fashion",
+     "vendor_id": null,
+     "valid_to": null
+    }
+   ],
+   "sections": [
+    {
+     "category_id": 7,
+     "category_name": "Men",
+     "products": [
+      {
+       "id": 17,
+       "vendor_id": 3,
+       "category_id": 7,
+       "category_name": "Men",
+       "name": "Cotton Round Neck T-Shirt",
+       "description": "Cotton Round Neck T-Shirt from Trend Zone Fashion",
+       "image_url": null,
+       "emoji": "👕",
+       "images": null,
+       "selling_price": 447.0,
+       "mrp": 499.0,
+       "unit": "1 pc",
+       "is_veg": null,
+       "variants": [
+        {
+         "name": "Size",
+         "required": true,
+         "options": [
+          {
+           "label": "S",
+           "extra_price": 0
+          },
+          {
+           "label": "M",
+           "extra_price": 0
+          },
+          {
+           "label": "L",
+           "extra_price": 0
+          },
+          {
+           "label": "XL",
+           "extra_price": 0
+          }
+         ]
+        }
+       ],
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 18,
+       "vendor_id": 3,
+       "category_id": 7,
+       "category_name": "Men",
+       "name": "Slim Fit Jeans",
+       "description": "Slim Fit Jeans from Trend Zone Fashion",
+       "image_url": null,
+       "emoji": "👖",
+       "images": null,
+       "selling_price": 1119.0,
+       "mrp": 1249.0,
+       "unit": "1 pc",
+       "is_veg": null,
+       "variants": [
+        {
+         "name": "Size",
+         "required": true,
+         "options": [
+          {
+           "label": "S",
+           "extra_price": 0
+          },
+          {
+           "label": "M",
+           "extra_price": 0
+          },
+          {
+           "label": "L",
+           "extra_price": 0
+          },
+          {
+           "label": "XL",
+           "extra_price": 0
+          }
+         ]
+        }
+       ],
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 8,
+     "category_name": "Women",
+     "products": [
+      {
+       "id": 19,
+       "vendor_id": 3,
+       "category_id": 8,
+       "category_name": "Women",
+       "name": "Floral Kurti",
+       "description": "Floral Kurti from Trend Zone Fashion",
+       "image_url": null,
+       "emoji": "👗",
+       "images": null,
+       "selling_price": 783.0,
+       "mrp": 874.0,
+       "unit": "1 pc",
+       "is_veg": null,
+       "variants": [
+        {
+         "name": "Size",
+         "required": true,
+         "options": [
+          {
+           "label": "S",
+           "extra_price": 0
+          },
+          {
+           "label": "M",
+           "extra_price": 0
+          },
+          {
+           "label": "L",
+           "extra_price": 0
+          },
+          {
+           "label": "XL",
+           "extra_price": 0
+          }
+         ]
+        }
+       ],
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 20,
+       "vendor_id": 3,
+       "category_id": 8,
+       "category_name": "Women",
+       "name": "Palazzo Pants",
+       "description": "Palazzo Pants from Trend Zone Fashion",
+       "image_url": null,
+       "emoji": "👘",
+       "images": null,
+       "selling_price": 559.0,
+       "mrp": 624.0,
+       "unit": "1 pc",
+       "is_veg": null,
+       "variants": [
+        {
+         "name": "Size",
+         "required": true,
+         "options": [
+          {
+           "label": "S",
+           "extra_price": 0
+          },
+          {
+           "label": "M",
+           "extra_price": 0
+          },
+          {
+           "label": "L",
+           "extra_price": 0
+          },
+          {
+           "label": "XL",
+           "extra_price": 0
+          }
+         ]
+        }
+       ],
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    }
+   ]
+  },
+  "4": {
+   "shop": {
+    "id": 4,
+    "code": "VEN1004",
+    "business_name": "Spice Hub Pure Veg",
+    "service_type": "restaurant",
+    "emoji": "🥞",
+    "color_hex": "#FFF1C9",
+    "area": "Ameerpet",
+    "offer_text": null,
+    "price_for_two": 300,
+    "city": "Hyderabad",
+    "description": "South & North Indian vegetarian",
+    "cuisines": [
+     "South Indian",
+     "North Indian"
+    ],
+    "logo_url": null,
+    "banner_url": null,
+    "address_line": "Ameerpet X Roads",
+    "latitude": 17.4375,
+    "longitude": 78.4482,
+    "is_open": true,
+    "is_pure_veg": true,
+    "rating_avg": 4.3,
+    "rating_count": 120,
+    "opening_time": null,
+    "closing_time": null,
+    "min_order_amount": 0.0,
+    "distance_km": 2.05,
+    "eta_minutes": 26,
+    "delivery_fee": 25.0
+   },
+   "coupons": [
+    {
+     "id": 1,
+     "code": "WELCOME50",
+     "description": "50% off up to ₹100 on first order",
+     "discount_type": "percent",
+     "discount_value": 50.0,
+     "max_discount": 100.0,
+     "min_order_amount": 149.0,
+     "service_type": null,
+     "vendor_id": null,
+     "valid_to": null
+    }
+   ],
+   "sections": [
+    {
+     "category_id": 9,
+     "category_name": "Breakfast",
+     "products": [
+      {
+       "id": 22,
+       "vendor_id": 4,
+       "category_id": 9,
+       "category_name": "Breakfast",
+       "name": "Idli Vada",
+       "description": "Idli Vada from Spice Hub Pure Veg",
+       "image_url": null,
+       "emoji": "🍘",
+       "images": null,
+       "selling_price": 66.0,
+       "mrp": 75.0,
+       "unit": "1 plate",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": null,
+       "is_available": true
+      },
+      {
+       "id": 21,
+       "vendor_id": 4,
+       "category_id": 9,
+       "category_name": "Breakfast",
+       "name": "Masala Dosa",
+       "description": "Masala Dosa from Spice Hub Pure Veg",
+       "image_url": null,
+       "emoji": "🥞",
+       "images": null,
+       "selling_price": 88.0,
+       "mrp": 100.0,
+       "unit": "1 plate",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": null,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 10,
+     "category_name": "Meals",
+     "products": [
+      {
+       "id": 24,
+       "vendor_id": 4,
+       "category_id": 10,
+       "category_name": "Meals",
+       "name": "Paneer Butter Masala",
+       "description": "Paneer Butter Masala from Spice Hub Pure Veg",
+       "image_url": null,
+       "emoji": "🍲",
+       "images": null,
+       "selling_price": 220.0,
+       "mrp": 250.0,
+       "unit": "1 bowl",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": null,
+       "is_available": true
+      },
+      {
+       "id": 23,
+       "vendor_id": 4,
+       "category_id": 10,
+       "category_name": "Meals",
+       "name": "South Indian Thali",
+       "description": "South Indian Thali from Spice Hub Pure Veg",
+       "image_url": null,
+       "emoji": "🍱",
+       "images": null,
+       "selling_price": 198.0,
+       "mrp": 225.0,
+       "unit": "1 thali",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": null,
+       "is_available": true
+      }
+     ]
+    }
+   ]
+  },
+  "5": {
+   "shop": {
+    "id": 5,
+    "code": "VEN1005",
+    "business_name": "Daily Basket",
+    "service_type": "grocery",
+    "emoji": "🧺",
+    "color_hex": "#E8F3E2",
+    "area": "Madhapur",
+    "offer_text": "Free delivery above ₹399",
+    "price_for_two": null,
+    "city": "Hyderabad",
+    "description": "Neighbourhood kirana with fast delivery",
+    "cuisines": [
+     "Snacks",
+     "Beverages"
+    ],
+    "logo_url": null,
+    "banner_url": null,
+    "address_line": "Madhapur Main Road",
+    "latitude": 17.4483,
+    "longitude": 78.3915,
+    "is_open": true,
+    "is_pure_veg": false,
+    "rating_avg": 4.3,
+    "rating_count": 120,
+    "opening_time": null,
+    "closing_time": null,
+    "min_order_amount": 0.0,
+    "distance_km": 7.88,
+    "eta_minutes": 36,
+    "delivery_fee": 44.4
+   },
+   "coupons": [
+    {
+     "id": 1,
+     "code": "WELCOME50",
+     "description": "50% off up to ₹100 on first order",
+     "discount_type": "percent",
+     "discount_value": 50.0,
+     "max_discount": 100.0,
+     "min_order_amount": 149.0,
+     "service_type": null,
+     "vendor_id": null,
+     "valid_to": null
+    },
+    {
+     "id": 2,
+     "code": "FRESH20",
+     "description": "₹20 off on grocery above ₹299",
+     "discount_type": "flat",
+     "discount_value": 20.0,
+     "max_discount": null,
+     "min_order_amount": 299.0,
+     "service_type": "grocery",
+     "vendor_id": null,
+     "valid_to": null
+    }
+   ],
+   "sections": [
+    {
+     "category_id": 11,
+     "category_name": "Snacks",
+     "products": [
+      {
+       "id": 26,
+       "vendor_id": 5,
+       "category_id": 11,
+       "category_name": "Snacks",
+       "name": "Haldiram Bhujia",
+       "description": "Haldiram Bhujia from Daily Basket",
+       "image_url": null,
+       "emoji": "🥨",
+       "images": null,
+       "selling_price": 59.0,
+       "mrp": 69.0,
+       "unit": "200 g",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 25,
+       "vendor_id": 5,
+       "category_id": 11,
+       "category_name": "Snacks",
+       "name": "Lays Classic",
+       "description": "Lays Classic from Daily Basket",
+       "image_url": null,
+       "emoji": "🥔",
+       "images": null,
+       "selling_price": 22.0,
+       "mrp": 25.0,
+       "unit": "52 g",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 12,
+     "category_name": "Beverages",
+     "products": [
+      {
+       "id": 27,
+       "vendor_id": 5,
+       "category_id": 12,
+       "category_name": "Beverages",
+       "name": "Coca Cola",
+       "description": "Coca Cola from Daily Basket",
+       "image_url": null,
+       "emoji": "🥤",
+       "images": null,
+       "selling_price": 43.0,
+       "mrp": 50.0,
+       "unit": "750 ml",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 28,
+       "vendor_id": 5,
+       "category_id": 12,
+       "category_name": "Beverages",
+       "name": "Tata Tea Gold",
+       "description": "Tata Tea Gold from Daily Basket",
+       "image_url": null,
+       "emoji": "🍵",
+       "images": null,
+       "selling_price": 157.0,
+       "mrp": 181.0,
+       "unit": "250 g",
+       "is_veg": true,
+       "variants": null,
+       "tags": null,
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    }
+   ]
+  },
+  "6": {
+   "shop": {
+    "id": 6,
+    "code": "VEN1006",
+    "business_name": "Style Loft",
+    "service_type": "fashion",
+    "emoji": "🛍️",
+    "color_hex": "#F1EBFE",
+    "area": "Kukatpally",
+    "offer_text": "Free delivery above ₹799",
+    "price_for_two": null,
+    "city": "Hyderabad",
+    "description": "Ethnic & party wear",
+    "cuisines": [
+     "Ethnic",
+     "Kids"
+    ],
+    "logo_url": null,
+    "banner_url": null,
+    "address_line": "KPHB Colony",
+    "latitude": 17.4849,
+    "longitude": 78.4138,
+    "is_open": true,
+    "is_pure_veg": false,
+    "rating_avg": 4.3,
+    "rating_count": 120,
+    "opening_time": null,
+    "closing_time": null,
+    "min_order_amount": 0.0,
+    "distance_km": 8.44,
+    "eta_minutes": 50,
+    "delivery_fee": 62.64
+   },
+   "coupons": [
+    {
+     "id": 1,
+     "code": "WELCOME50",
+     "description": "50% off up to ₹100 on first order",
+     "discount_type": "percent",
+     "discount_value": 50.0,
+     "max_discount": 100.0,
+     "min_order_amount": 149.0,
+     "service_type": null,
+     "vendor_id": null,
+     "valid_to": null
+    },
+    {
+     "id": 3,
+     "code": "STYLE10",
+     "description": "10% off fashion up to ₹200",
+     "discount_type": "percent",
+     "discount_value": 10.0,
+     "max_discount": 200.0,
+     "min_order_amount": 499.0,
+     "service_type": "fashion",
+     "vendor_id": null,
+     "valid_to": null
+    }
+   ],
+   "sections": [
+    {
+     "category_id": 13,
+     "category_name": "Ethnic",
+     "products": [
+      {
+       "id": 30,
+       "vendor_id": 6,
+       "category_id": 13,
+       "category_name": "Ethnic",
+       "name": "Men Kurta Set",
+       "description": "Men Kurta Set from Style Loft",
+       "image_url": null,
+       "emoji": "👔",
+       "images": null,
+       "selling_price": 1455.0,
+       "mrp": 1624.0,
+       "unit": "1 pc",
+       "is_veg": null,
+       "variants": [
+        {
+         "name": "Size",
+         "required": true,
+         "options": [
+          {
+           "label": "S",
+           "extra_price": 0
+          },
+          {
+           "label": "M",
+           "extra_price": 0
+          },
+          {
+           "label": "L",
+           "extra_price": 0
+          },
+          {
+           "label": "XL",
+           "extra_price": 0
+          }
+         ]
+        }
+       ],
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": 100,
+       "is_available": true
+      },
+      {
+       "id": 29,
+       "vendor_id": 6,
+       "category_id": 13,
+       "category_name": "Ethnic",
+       "name": "Silk Saree",
+       "description": "Silk Saree from Style Loft",
+       "image_url": null,
+       "emoji": "🥻",
+       "images": null,
+       "selling_price": 2127.0,
+       "mrp": 2374.0,
+       "unit": "1 pc",
+       "is_veg": null,
+       "variants": [
+        {
+         "name": "Size",
+         "required": true,
+         "options": [
+          {
+           "label": "S",
+           "extra_price": 0
+          },
+          {
+           "label": "M",
+           "extra_price": 0
+          },
+          {
+           "label": "L",
+           "extra_price": 0
+          },
+          {
+           "label": "XL",
+           "extra_price": 0
+          }
+         ]
+        }
+       ],
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category_id": 14,
+     "category_name": "Kids",
+     "products": [
+      {
+       "id": 31,
+       "vendor_id": 6,
+       "category_id": 14,
+       "category_name": "Kids",
+       "name": "Kids Party Frock",
+       "description": "Kids Party Frock from Style Loft",
+       "image_url": null,
+       "emoji": "👗",
+       "images": null,
+       "selling_price": 895.0,
+       "mrp": 999.0,
+       "unit": "1 pc",
+       "is_veg": null,
+       "variants": [
+        {
+         "name": "Size",
+         "required": true,
+         "options": [
+          {
+           "label": "S",
+           "extra_price": 0
+          },
+          {
+           "label": "M",
+           "extra_price": 0
+          },
+          {
+           "label": "L",
+           "extra_price": 0
+          },
+          {
+           "label": "XL",
+           "extra_price": 0
+          }
+         ]
+        }
+       ],
+       "tags": [
+        "bestseller"
+       ],
+       "stock_qty": 100,
+       "is_available": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "orders": [
+  {
+   "id": 8,
+   "order_number": "AG261223460517",
+   "status": "delivered",
+   "service_type": "grocery",
+   "payment_method": "cod",
+   "payment_status": "cod_collected",
+   "vendor": {
+    "id": 2,
+    "code": "VEN1002",
+    "name": "FreshMart Supermarket",
+    "logo_url": null,
+    "address": "Road No 12",
+    "area": "Banjara Hills",
+    "emoji": "🛒",
+    "color_hex": "#DFF3E6",
+    "latitude": 17.4126,
+    "longitude": 78.4482,
+    "service_type": "grocery",
+    "avg_prep_minutes": 10
+   },
+   "address": {
+    "id": 1,
+    "label": "Home",
+    "line": "Flat 301, Lake View Apartments",
+    "area": "Somajiguda",
+    "city": "Hyderabad",
+    "pincode": "500082",
+    "latitude": 17.4239,
+    "longitude": 78.4612
+   },
+   "customer_id": 1,
+   "dispatch": {
+    "state": "assigned",
+    "offered_to": null,
+    "offered_to_name": null,
+    "offered_at": null,
+    "expires_at": null,
+    "declined_by": [
+     "RID2003",
+     "RID2002"
+    ],
+    "attempts": 3
+   },
+   "delivery_address": "Flat 301, Lake View Apartments, Somajiguda, Hyderabad, 500082",
+   "delivery_contact_name": "Demo Customer",
+   "delivery_latitude": 17.4239,
+   "delivery_longitude": 78.4612,
+   "distance_km": 1.87,
+   "instructions": "Ring the bell",
+   "items": [
+    {
+     "id": 12,
+     "product_id": 10,
+     "name": "Apple Shimla",
+     "image_url": null,
+     "emoji": "🍎",
+     "vendor_unit_price": null,
+     "unit": "1 kg",
+     "is_veg": true,
+     "variants": null,
+     "quantity": 2,
+     "unit_price": 173.0,
+     "line_total": 346.0
+    }
+   ],
+   "item_count": 2,
+   "bill": {
+    "item_total": 346.0,
+    "delivery_fee": 20.0,
+    "platform_fee": 4.0,
+    "packaging_fee": 0.0,
+    "small_order_fee": 0.0,
+    "tax": 66.6,
+    "tax_percent": 18.0,
+    "taxable_amount": 370.0,
+    "discount": 0.0,
+    "tip": 0.0,
+    "grand_total": 436.6,
+    "coupon_code": null
+   },
+   "timeline": [
+    {
+     "status": "placed",
+     "label": "Order placed",
+     "done": true,
+     "at": "2026-12-23T21:22:28.680257+05:30"
+    },
+    {
+     "status": "accepted",
+     "label": "Confirmed by store",
+     "done": true,
+     "at": "2026-12-23T21:22:29.012510+05:30"
+    },
+    {
+     "status": "packed",
+     "label": "Packed",
+     "done": true,
+     "at": "2026-12-23T21:22:29.039998+05:30"
+    },
+    {
+     "status": "assigned",
+     "label": "Delivery partner assigned",
+     "done": true,
+     "at": "2026-12-23T21:23:30.575246+05:30"
+    },
+    {
+     "status": "picked_up",
+     "label": "Out for delivery",
+     "done": true,
+     "at": "2026-12-23T21:23:32.449187+05:30"
+    },
+    {
+     "status": "delivered",
+     "label": "Delivered",
+     "done": true,
+     "at": "2026-12-23T21:23:33.289215+05:30"
+    }
+   ],
+   "estimated_delivery_minutes": 20,
+   "is_rated": false,
+   "cancel_reason": null,
+   "history": [
+    {
+     "status": "placed",
+     "note": null,
+     "actor": "customer",
+     "at": "2026-12-23T21:22:28.684408+05:30"
+    },
+    {
+     "status": "accepted",
+     "note": null,
+     "actor": "vendor",
+     "at": "2026-12-23T21:22:29.013470+05:30"
+    },
+    {
+     "status": "packed",
+     "note": null,
+     "actor": "vendor",
+     "at": "2026-12-23T21:22:29.041837+05:30"
+    },
+    {
+     "status": "assigned",
+     "note": "Assigned to Ravi Kumar",
+     "actor": "delivery",
+     "at": "2026-12-23T21:23:30.576711+05:30"
+    },
+    {
+     "status": "picked_up",
+     "note": null,
+     "actor": "delivery",
+     "at": "2026-12-23T21:23:32.450412+05:30"
+    },
+    {
+     "status": "delivered",
+     "note": null,
+     "actor": "delivery",
+     "at": "2026-12-23T21:23:33.290104+05:30"
+    }
+   ],
+   "rating": null,
+   "placed_at": "2026-12-23T21:22:28.680257+05:30",
+   "delivered_at": "2026-12-23T21:23:33.289215+05:30",
+   "created_at": "2026-12-23T21:22:28.680592+05:30",
+   "delivery_partner": {
+    "id": 1,
+    "code": "RID2001",
+    "name": "Ravi Kumar",
+    "photo_url": null,
+    "vehicle_type": "bike",
+    "vehicle_number": "TS09EA1234",
+    "rating": 4.6,
+    "total_deliveries": 3,
+    "latitude": 17.4128,
+    "longitude": 78.448,
+    "last_location_at": "2026-12-23T21:23:41.518153+05:30",
+    "phone_masked": "91******01",
+    "can_call_in_app": false
+   },
+   "delivery_otp": null
+  },
+  {
+   "id": 4,
+   "order_number": "AG261223587609",
+   "status": "rejected",
+   "service_type": "grocery",
+   "payment_method": "cod",
+   "payment_status": "cod_pending",
+   "vendor": {
+    "id": 2,
+    "code": "VEN1002",
+    "name": "FreshMart Supermarket",
+    "logo_url": null,
+    "address": "Road No 12",
+    "area": "Banjara Hills",
+    "emoji": "🛒",
+    "color_hex": "#DFF3E6",
+    "latitude": 17.4126,
+    "longitude": 78.4482,
+    "service_type": "grocery",
+    "avg_prep_minutes": 10
+   },
+   "address": {
+    "id": 1,
+    "label": "Home",
+    "line": "Flat 301, Lake View Apartments",
+    "area": "Somajiguda",
+    "city": "Hyderabad",
+    "pincode": "500082",
+    "latitude": 17.4239,
+    "longitude": 78.4612
+   },
+   "customer_id": 1,
+   "dispatch": {
+    "state": "idle",
+    "offered_to": null,
+    "offered_to_name": null,
+    "offered_at": null,
+    "expires_at": null,
+    "declined_by": [],
+    "attempts": 0
+   },
+   "delivery_address": "Flat 301, Lake View Apartments, Somajiguda, Hyderabad, 500082",
+   "delivery_contact_name": "Demo Customer",
+   "delivery_latitude": 17.4239,
+   "delivery_longitude": 78.4612,
+   "distance_km": 1.87,
+   "instructions": "Please pack the milk separately",
+   "items": [
+    {
+     "id": 7,
+     "product_id": 10,
+     "name": "Apple Shimla",
+     "image_url": null,
+     "emoji": "🍎",
+     "vendor_unit_price": null,
+     "unit": "1 kg",
+     "is_veg": true,
+     "variants": null,
+     "quantity": 1,
+     "unit_price": 173.0,
+     "line_total": 173.0
+    },
+    {
+     "id": 8,
+     "product_id": 11,
+     "name": "Amul Taaza Milk",
+     "image_url": null,
+     "emoji": "🥛",
+     "vendor_unit_price": null,
+     "unit": "500 ml",
+     "is_veg": true,
+     "variants": null,
+     "quantity": 2,
+     "unit_price": 29.0,
+     "line_total": 58.0
+    }
+   ],
+   "item_count": 3,
+   "bill": {
+    "item_total": 231.0,
+    "delivery_fee": 20.0,
+    "platform_fee": 4.0,
+    "packaging_fee": 0.0,
+    "small_order_fee": 0.0,
+    "tax": 45.9,
+    "tax_percent": 18.0,
+    "taxable_amount": 255.0,
+    "discount": 0.0,
+    "tip": 0.0,
+    "grand_total": 300.9,
+    "coupon_code": null
+   },
+   "timeline": [
+    {
+     "status": "placed",
+     "label": "Order placed",
+     "done": true,
+     "at": "2026-12-23T21:16:32.044305+05:30"
+    },
+    {
+     "status": "accepted",
+     "label": "Confirmed by store",
+     "done": false,
+     "at": null
+    },
+    {
+     "status": "packed",
+     "label": "Packed",
+     "done": false,
+     "at": null
+    },
+    {
+     "status": "assigned",
+     "label": "Delivery partner assigned",
+     "done": false,
+     "at": null
+    },
+    {
+     "status": "picked_up",
+     "label": "Out for delivery",
+     "done": false,
+     "at": null
+    },
+    {
+     "status": "delivered",
+     "label": "Delivered",
+     "done": false,
+     "at": null
+    }
+   ],
+   "estimated_delivery_minutes": 20,
+   "is_rated": false,
+   "cancel_reason": "Too many orders right now",
+   "history": [
+    {
+     "status": "placed",
+     "note": null,
+     "actor": "customer",
+     "at": "2026-12-23T21:16:32.051655+05:30"
+    },
+    {
+     "status": "rejected",
+     "note": "Too many orders right now",
+     "actor": "vendor",
+     "at": "2026-12-23T21:16:32.668527+05:30"
+    }
+   ],
+   "rating": null,
+   "placed_at": "2026-12-23T21:16:32.044305+05:30",
+   "delivered_at": null,
+   "created_at": "2026-12-23T21:16:32.044741+05:30",
+   "delivery_partner": null,
+   "delivery_otp": null
+  },
+  {
+   "id": 2,
+   "order_number": "AG261223335095",
+   "status": "delivered",
+   "service_type": "restaurant",
+   "payment_method": "razorpay",
+   "payment_status": "paid",
+   "vendor": {
+    "id": 1,
+    "code": "VEN1001",
+    "name": "Paradise Biryani House",
+    "logo_url": null,
+    "address": "Paradise Circle, SD Road",
+    "area": "Secunderabad",
+    "emoji": "🍛",
+    "color_hex": "#FDE8D7",
+    "latitude": 17.4435,
+    "longitude": 78.4867,
+    "service_type": "restaurant",
+    "avg_prep_minutes": 20
+   },
+   "address": {
+    "id": 1,
+    "label": "Home",
+    "line": "Flat 301, Lake View Apartments",
+    "area": "Somajiguda",
+    "city": "Hyderabad",
+    "pincode": "500082",
+    "latitude": 17.4239,
+    "longitude": 78.4612
+   },
+   "customer_id": 1,
+   "dispatch": {
+    "state": "assigned",
+    "offered_to": null,
+    "offered_to_name": null,
+    "offered_at": null,
+    "expires_at": null,
+    "declined_by": [],
+    "attempts": 1
+   },
+   "delivery_address": "Flat 301, Lake View Apartments, Somajiguda, Hyderabad, 500082",
+   "delivery_contact_name": "Demo Customer",
+   "delivery_latitude": 17.4239,
+   "delivery_longitude": 78.4612,
+   "distance_km": 3.47,
+   "instructions": null,
+   "items": [
+    {
+     "id": 3,
+     "product_id": 1,
+     "name": "Chicken Dum Biryani",
+     "image_url": null,
+     "emoji": "🍗",
+     "vendor_unit_price": null,
+     "unit": "1 plate",
+     "is_veg": false,
+     "variants": null,
+     "quantity": 2,
+     "unit_price": 308.0,
+     "line_total": 616.0
+    },
+    {
+     "id": 4,
+     "product_id": 4,
+     "name": "Chicken 65",
+     "image_url": null,
+     "emoji": "🍗",
+     "vendor_unit_price": null,
+     "unit": "8 pcs",
+     "is_veg": false,
+     "variants": null,
+     "quantity": 1,
+     "unit_price": 264.0,
+     "line_total": 264.0
+    }
+   ],
+   "item_count": 3,
+   "bill": {
+    "item_total": 880.0,
+    "delivery_fee": 27.82,
+    "platform_fee": 5.0,
+    "packaging_fee": 10.0,
+    "small_order_fee": 0.0,
+    "tax": 166.11,
+    "tax_percent": 18.0,
+    "taxable_amount": 922.82,
+    "discount": 0.0,
+    "tip": 0.0,
+    "grand_total": 1088.93,
+    "coupon_code": null
+   },
+   "timeline": [
+    {
+     "status": "placed",
+     "label": "Order placed",
+     "done": true,
+     "at": "2026-12-23T15:15:02.135203+05:30"
+    },
+    {
+     "status": "accepted",
+     "label": "Confirmed by store",
+     "done": true,
+     "at": "2026-12-23T15:23:35.396189+05:30"
+    },
+    {
+     "status": "packed",
+     "label": "Packed",
+     "done": true,
+     "at": "2026-12-23T15:23:55.495357+05:30"
+    },
+    {
+     "status": "assigned",
+     "label": "Delivery partner assigned",
+     "done": true,
+     "at": "2026-12-23T15:24:08.040309+05:30"
+    },
+    {
+     "status": "picked_up",
+     "label": "Out for delivery",
+     "done": true,
+     "at": "2026-12-23T15:26:32.091181+05:30"
+    },
+    {
+     "status": "delivered",
+     "label": "Delivered",
+     "done": true,
+     "at": "2026-12-23T15:26:52.931477+05:30"
+    }
+   ],
+   "estimated_delivery_minutes": 35,
+   "is_rated": false,
+   "cancel_reason": null,
+   "history": [
+    {
+     "status": "payment_pending",
+     "note": null,
+     "actor": "customer",
+     "at": "2026-12-23T15:15:00.170708+05:30"
+    },
+    {
+     "status": "placed",
+     "note": "Payment received",
+     "actor": "system",
+     "at": "2026-12-23T15:15:02.138825+05:30"
+    },
+    {
+     "status": "accepted",
+     "note": null,
+     "actor": "vendor",
+     "at": "2026-12-23T15:23:35.401491+05:30"
+    },
+    {
+     "status": "packed",
+     "note": null,
+     "actor": "vendor",
+     "at": "2026-12-23T15:23:55.497052+05:30"
+    },
+    {
+     "status": "assigned",
+     "note": "Assigned to Suresh Yadav",
+     "actor": "delivery",
+     "at": "2026-12-23T15:24:08.041890+05:30"
+    },
+    {
+     "status": "picked_up",
+     "note": null,
+     "actor": "delivery",
+     "at": "2026-12-23T15:26:32.093625+05:30"
+    },
+    {
+     "status": "delivered",
+     "note": null,
+     "actor": "delivery",
+     "at": "2026-12-23T15:26:52.933077+05:30"
+    }
+   ],
+   "rating": null,
+   "placed_at": "2026-12-23T15:15:02.135203+05:30",
+   "delivered_at": "2026-12-23T15:26:52.931477+05:30",
+   "created_at": "2026-12-23T15:15:00.150608+05:30",
+   "delivery_partner": {
+    "id": 3,
+    "code": "RID2003",
+    "name": "Suresh Yadav",
+    "photo_url": null,
+    "vehicle_type": "bike",
+    "vehicle_number": "TS07EC9012",
+    "rating": 4.6,
+    "total_deliveries": 2,
+    "latitude": 17.4435,
+    "longitude": 78.48669833333334,
+    "last_location_at": "2026-12-23T15:28:07.776106+05:30",
+    "phone_masked": "91******03",
+    "can_call_in_app": false
+   },
+   "delivery_otp": null
+  },
+  {
+   "id": 1,
+   "order_number": "AG261223861022",
+   "status": "delivered",
+   "service_type": "restaurant",
+   "payment_method": "cod",
+   "payment_status": "cod_collected",
+   "vendor": {
+    "id": 1,
+    "code": "VEN1001",
+    "name": "Paradise Biryani House",
+    "logo_url": null,
+    "address": "Paradise Circle, SD Road",
+    "area": "Secunderabad",
+    "emoji": "🍛",
+    "color_hex": "#FDE8D7",
+    "latitude": 17.4435,
+    "longitude": 78.4867,
+    "service_type": "restaurant",
+    "avg_prep_minutes": 20
+   },
+   "address": {
+    "id": 1,
+    "label": "Home",
+    "line": "Flat 301, Lake View Apartments",
+    "area": "Somajiguda",
+    "city": "Hyderabad",
+    "pincode": "500082",
+    "latitude": 17.4239,
+    "longitude": 78.4612
+   },
+   "customer_id": 1,
+   "dispatch": {
+    "state": "assigned",
+    "offered_to": null,
+    "offered_to_name": null,
+    "offered_at": null,
+    "expires_at": null,
+    "declined_by": [],
+    "attempts": 1
+   },
+   "delivery_address": "Flat 301, Lake View Apartments, Somajiguda, Hyderabad, 500082",
+   "delivery_contact_name": "Demo Customer",
+   "delivery_latitude": 17.4239,
+   "delivery_longitude": 78.4612,
+   "distance_km": 3.47,
+   "instructions": "E2E test order",
+   "items": [
+    {
+     "id": 1,
+     "product_id": 1,
+     "name": "Chicken Dum Biryani",
+     "image_url": null,
+     "emoji": "🍗",
+     "vendor_unit_price": null,
+     "unit": "1 plate",
+     "is_veg": false,
+     "variants": null,
+     "quantity": 2,
+     "unit_price": 308.0,
+     "line_total": 616.0
+    },
+    {
+     "id": 2,
+     "product_id": 4,
+     "name": "Chicken 65",
+     "image_url": null,
+     "emoji": "🍗",
+     "vendor_unit_price": null,
+     "unit": "8 pcs",
+     "is_veg": false,
+     "variants": null,
+     "quantity": 1,
+     "unit_price": 264.0,
+     "line_total": 264.0
+    }
+   ],
+   "item_count": 3,
+   "bill": {
+    "item_total": 880.0,
+    "delivery_fee": 27.82,
+    "platform_fee": 5.0,
+    "packaging_fee": 10.0,
+    "small_order_fee": 0.0,
+    "tax": 166.11,
+    "tax_percent": 18.0,
+    "taxable_amount": 922.82,
+    "discount": 0.0,
+    "tip": 20.0,
+    "grand_total": 1108.93,
+    "coupon_code": null
+   },
+   "timeline": [
+    {
+     "status": "placed",
+     "label": "Order placed",
+     "done": true,
+     "at": "2026-12-23T15:08:02.190268+05:30"
+    },
+    {
+     "status": "accepted",
+     "label": "Confirmed by store",
+     "done": true,
+     "at": "2026-12-23T15:08:17.288223+05:30"
+    },
+    {
+     "status": "packed",
+     "label": "Packed",
+     "done": true,
+     "at": "2026-12-23T15:08:17.313215+05:30"
+    },
+    {
+     "status": "assigned",
+     "label": "Delivery partner assigned",
+     "done": true,
+     "at": "2026-12-23T15:08:18.198560+05:30"
+    },
+    {
+     "status": "picked_up",
+     "label": "Out for delivery",
+     "done": true,
+     "at": "2026-12-23T15:08:18.225180+05:30"
+    },
+    {
+     "status": "delivered",
+     "label": "Delivered",
+     "done": true,
+     "at": "2026-12-23T15:08:18.287130+05:30"
+    }
+   ],
+   "estimated_delivery_minutes": 35,
+   "is_rated": true,
+   "cancel_reason": null,
+   "history": [
+    {
+     "status": "placed",
+     "note": null,
+     "actor": "customer",
+     "at": "2026-12-23T15:08:02.203289+05:30"
+    },
+    {
+     "status": "accepted",
+     "note": null,
+     "actor": "vendor",
+     "at": "2026-12-23T15:08:17.291412+05:30"
+    },
+    {
+     "status": "packed",
+     "note": null,
+     "actor": "vendor",
+     "at": "2026-12-23T15:08:17.317445+05:30"
+    },
+    {
+     "status": "assigned",
+     "note": "Assigned to Suresh Yadav",
+     "actor": "delivery",
+     "at": "2026-12-23T15:08:18.200920+05:30"
+    },
+    {
+     "status": "picked_up",
+     "note": null,
+     "actor": "delivery",
+     "at": "2026-12-23T15:08:18.226427+05:30"
+    },
+    {
+     "status": "arrived",
+     "note": null,
+     "actor": "delivery",
+     "at": "2026-12-23T15:08:18.251866+05:30"
+    },
+    {
+     "status": "delivered",
+     "note": null,
+     "actor": "delivery",
+     "at": "2026-12-23T15:08:18.288183+05:30"
+    }
+   ],
+   "rating": {
+    "store": 5,
+    "rider": 4,
+    "comment": "On time — Tasty",
+    "at": "2026-12-23T15:09:14.705192+05:30"
+   },
+   "placed_at": "2026-12-23T15:08:02.190268+05:30",
+   "delivered_at": "2026-12-23T15:08:18.287130+05:30",
+   "created_at": "2026-12-23T15:08:02.192005+05:30",
+   "delivery_partner": {
+    "id": 3,
+    "code": "RID2003",
+    "name": "Suresh Yadav",
+    "photo_url": null,
+    "vehicle_type": "bike",
+    "vehicle_number": "TS07EC9012",
+    "rating": 4.6,
+    "total_deliveries": 2,
+    "latitude": 17.4435,
+    "longitude": 78.48669833333334,
+    "last_location_at": "2026-12-23T15:28:07.776106+05:30",
+    "phone_masked": "91******03",
+    "can_call_in_app": false
+   },
+   "delivery_otp": null
+  }
+ ]
+}

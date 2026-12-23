@@ -55,6 +55,8 @@
 .cu-areas button:hover{border-color:var(--primary)}
 .cu-areas button.on{background:var(--primary);border-color:var(--primary);color:#fff}
 .cu-form-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cu-form-two>*{min-width:0}
+.cu-form-two .ag-input input{min-width:0;width:100%}
 
 /* footer */
 .cu-foot{background:var(--primary-dark);color:rgba(255,255,255,.8);margin-top:24px}
@@ -71,8 +73,6 @@
 
 /* ---------------------------------------------------------------- home */
 .cu-hero{background:var(--primary);color:#fff;padding:26px 0 64px;border-radius:0 0 28px 28px}
-.cu-hero-loc{display:none;align-items:center;gap:4px;color:#fff;text-align:left;flex-wrap:wrap;max-width:100%}
-.cu-hero-loc small{flex-basis:100%;padding-left:24px;font-size:.72rem;color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cu-hero-greet{margin:4px 0 16px}
 .cu-hero-search{display:flex;align-items:center;gap:12px;width:100%;max-width:720px;height:54px;padding:0 18px;background:#fff;border-radius:var(--r-md);color:var(--muted);font-size:.95rem;text-align:left;box-shadow:0 8px 24px rgba(0,0,0,.12)}
 .cu-hero-search span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -211,7 +211,7 @@
 .cu-method:hover{background:var(--primary-soft)}
 .cu-upi{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 16px 14px}
 .cu-upi button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border-radius:var(--r-md);border:1.5px solid var(--border);background:#fff}
-.cu-upi button span{font-size:1.4rem}
+.cu-upi-emoji{font-size:1.4rem;line-height:1.2}
 .cu-upi button.on{border-color:var(--primary);background:var(--primary-soft)}
 .cu-simfail{display:block;margin:12px auto 0;color:var(--muted);font-size:.74rem}
 .cu-simfail:hover{text-decoration:underline}
@@ -225,7 +225,7 @@
 .cu-map{width:100%;overflow:hidden;background:#EEF3EF}
 .cu-map svg{display:block}
 .cu-map-rider{transition:transform 2s linear}
-.cu-map-pill{position:absolute;top:12px;left:12px}
+.cu-map-pill{position:absolute;bottom:12px;left:12px}
 .cu-map-pill .ag-badge{box-shadow:var(--shadow)}
 .cu-eta{display:flex;align-items:center;gap:14px;padding:16px;margin-bottom:14px;border-radius:var(--r-lg);background:var(--primary)}
 .cu-eta.ended{background:var(--text2)}
@@ -244,12 +244,12 @@
 .cu-help{display:inline-flex;align-items:center;gap:4px;padding:6px 12px;border-radius:99px;background:var(--primary-light);color:var(--primary);font-size:.74rem;font-weight:600}
 .cu-col-side>.ag-btn+.ag-btn{margin-top:10px}
 .cu-placed{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:90;display:flex;flex-direction:column;align-items:center;gap:6px;padding:28px 36px;border-radius:var(--r-xl);background:var(--primary);box-shadow:var(--shadow-lg);pointer-events:none;animation:cu-fade 3.2s ease forwards;max-width:calc(100vw - 40px)}
-.cu-placed>span{font-size:3rem}
+.cu-placed-emoji{font-size:3rem;line-height:1.2}
 @keyframes cu-fade{0%{opacity:0;transform:translate(-50%,-50%) scale(.9)}8%{opacity:1;transform:translate(-50%,-50%) scale(1)}88%{opacity:1}100%{opacity:0}}
 
 /* orders */
 .cu-page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:8px 0 14px}
-.cu-order-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px}
+.cu-order-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;align-items:start}
 .cu-order-card .ag-divider{margin:10px 0}
 .cu-order-actions{gap:10px;margin-top:12px;flex-wrap:wrap}
 
@@ -319,7 +319,6 @@
   .cu-cartbar-wrap.with-tabs{bottom:62px}
 
   .cu-hero{padding:16px 0 56px;border-radius:0 0 24px 24px}
-  .cu-hero-loc{display:flex}
   .cu-hero-greet{font-size:1.3rem;margin:14px 0 12px}
   .cu-hero-search{height:50px}
   .cu-cats{gap:8px;margin-top:-36px}
@@ -346,9 +345,9 @@
   .cu-paybar{position:fixed;left:0;right:0;bottom:0;z-index:45;border-radius:var(--r-lg) var(--r-lg) 0 0;padding:12px 14px calc(12px + env(safe-area-inset-bottom))}
   .cu-two:has(.cu-paybar){padding-bottom:84px}
   .cu-order-grid{grid-template-columns:1fr}
+  .cu-map{height:250px!important}
   .cu-addr-grid{grid-template-columns:1fr}
   .cu-rzp{margin-top:0;border-radius:var(--r-lg)}
-  .cu-upi{grid-template-columns:repeat(2,1fr)}
   .cu-prof-hero{border-radius:var(--r-xl) var(--r-xl) 0 0}
   .cu-foot-in{padding:24px 14px 14px}
 }

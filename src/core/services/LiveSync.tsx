@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { AppState } from 'react-native';
-import { LOCATION_PUSH_MS, POLL_MS, WS_URL } from '../constants/Config';
+import { LOCATION_PUSH_MS, POLL_MS, STATIC_DATA, WS_URL } from '../constants/Config';
 import { store, useAppDispatch, useAppSelector } from '../store';
 import {
   LoadAppConfigAction, PushRiderLocationAction, SyncAdminAction, SyncCustomerOrdersAction, SyncCustomerProfileAction, SyncDeliveryAction, SyncVendorAction,
@@ -60,7 +60,8 @@ export default function LiveSync() {
 
   // WebSocket with reconnect
   useEffect(() => {
-    if (!role || !token) return;
+    // static data mode has no server to connect to; polling below still refreshes the screens
+    if (!role || !token || STATIC_DATA) return;
     let closed = false;
     let retry = 1000;
     let timer: ReturnType<typeof setTimeout> | null = null;

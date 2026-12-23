@@ -13,6 +13,14 @@ const RELEASE_SERVER = 'http://192.168.0.108:8000'; // TODO: https://api.your-do
 // WEB: set VITE_API_URL in .env (e.g. https://api.annigo.in for production). Falls back to the mobile defaults.
 export const SERVER_URL: string = (import.meta as any).env?.VITE_API_URL || (__DEV__ ? DEBUG_SERVER : RELEASE_SERVER);
 
+/**
+ * STATIC DATA MODE (website demo without a backend): VITE_STATIC_DATA=true in .env.
+ * Every API call is answered from src/web/static (recorded sample data) instead of the server,
+ * the sign-in page is skipped and the website opens on the customer screens.
+ * Set it to false to use the real APIs again (all API code is unchanged).
+ */
+export const STATIC_DATA: boolean = (import.meta as any).env?.VITE_STATIC_DATA === 'true';
+
 /** every service builds its URL as `${BASE_URL}${EP.<role>.<name>}` */
 export const BASE_URL = `${SERVER_URL}/api/v1`;
 export const WS_URL = `${BASE_URL.replace(/^http/, 'ws')}/ws`;

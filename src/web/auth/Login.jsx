@@ -11,6 +11,7 @@ import { Alert } from '../shims/react-native';
 import { DEMO } from '../../core/constants/AppData';
 import { useAppDispatch } from '../../core/store';
 import { CompleteSignupAction, PartnerLoginAction, SendOtpAction, SignOutAction, VerifyOtpAction } from '../../core/store/actions';
+import { STATIC_DATA } from '../../core/constants/Config';
 import { isValidPhone } from '../../core/utilities/format';
 import { useNav, useRouteParams } from '../nav';
 import { Button, Icon, InfoBanner, Input, Text } from '../ui/kit';
@@ -53,10 +54,19 @@ export default function Login() {
       <aside className="auth-art">
         <Logo size={60} light />
         <div>
-          <h2>One login for everyone</h2>
-          <p>Customers, store partners, delivery partners and the AnniGo team all sign in here. We open the right screen for your account automatically.</p>
+          {STATIC_DATA ? (
+            <>
+              <h2>Everything you need, delivered</h2>
+              <p>Food, groceries and fashion from stores near you. Sign in with any 10-digit mobile number: we fill in the code for you.</p>
+            </>
+          ) : (
+            <>
+              <h2>One login for everyone</h2>
+              <p>Customers, store partners, delivery partners and the AnniGo team all sign in here. We open the right screen for your account automatically.</p>
+            </>
+          )}
         </div>
-        {import.meta.env.DEV ? (
+        {import.meta.env.DEV && !STATIC_DATA ? (
           <div>
             <div className="auth-demo">
               {DEMO_CARDS.map((d) => (
@@ -75,6 +85,8 @@ export default function Login() {
 
       <main className="auth-main">
         <div className="auth-box">
+          {/* static data mode: customer sign-in only (partner logins need the real backend) */}
+          {STATIC_DATA ? null : (
           <div className="auth-tabs" role="tablist" aria-label="I am a">
             {TABS.map((t) => (
               <button key={t.key} type="button" role="tab" aria-selected={role === t.key} className={role === t.key ? 'on' : ''} onClick={() => setRole(t.key)}>
@@ -82,7 +94,8 @@ export default function Login() {
               </button>
             ))}
           </div>
-          {role === 'customer'
+          )}
+          {role === 'customer' || STATIC_DATA
             ? <CustomerLogin key={`c-${prefill?.at ?? 0}`} initialPhone={prefill?.role === 'customer' ? prefill.id : ''} />
             : <PartnerLogin key={`${role}-${prefill?.at ?? 0}`} role={role} initial={prefill?.role === role ? prefill : null} />}
           <p className="legal-line">AnniGo is owned and operated by GSR Technocraft LLP</p>
@@ -123,6 +136,8 @@ function CustomerLogin({ initialPhone = '' }) {
         setOtp('');
         setTimer(30);
         setStep('otp');
+        // static data mode: fill in the code like an SMS autofill, then verify it
+        if (STATIC_DATA && r.devOtp) setTimeout(() => { setOtp(r.devOtp); verify(r.devOtp); }, 700);
       }
     });
   };

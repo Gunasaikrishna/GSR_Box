@@ -10,12 +10,13 @@
  *    retried, so users stay logged in until they log out or uninstall the app
  *  - every failure is an ApiError: statusCode (0 = no network / timeout) + the server's readable message
  */
-import { API_TIMEOUT_MS, BASE_URL } from '../constants/Config';
+import { API_TIMEOUT_MS, BASE_URL, STATIC_DATA } from '../constants/Config';
 import { EP } from '../constants/ApiEndpoints';
 import { store } from '../store';
 import { logout, setTokens } from '../store/slices/authSlice';
 import { RefreshDto } from '../types/api';
 import { logApiError, logApiRequest, logApiResponse } from '../utilities/ApiLogger';
+import { staticRequest } from '../../web/static/backend';
 
 const fileName = 'httpServices(): ';
 
@@ -69,6 +70,12 @@ async function send<T>(method: Method, url: string, body: unknown, token: string
   const startedAt = Date.now();
   logApiRequest(method, url, body);
   try {
+    // STATIC DATA MODE: no server call, the answer comes from the recorded sample data (src/web/static)
+    if (STATIC_DATA) {
+      const { statusCode, data } = staticRequest(method, url, body);
+      if (statusCode < 200 || statusCode >= 300) throw new ApiError(statusCode, messageOf(data, statusCode), data);
+      return data as T;
+    }
     let response: Response;
     try {
       response = await fetch(url, {

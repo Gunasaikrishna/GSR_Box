@@ -169,7 +169,7 @@ export default function Payment() {
                     <div className="cu-upi">
                       {UPI_APPS.map((a) => (
                         <button key={a.key} type="button" className={upiApp === a.key ? 'on' : ''} aria-pressed={upiApp === a.key} onClick={() => setUpiApp(a.key)}>
-                          <span>{a.emoji}</span>
+                          <span className="cu-upi-emoji">{a.emoji}</span>
                           <Text variant="small" weight="semibold">{a.label}</Text>
                         </button>
                       ))}

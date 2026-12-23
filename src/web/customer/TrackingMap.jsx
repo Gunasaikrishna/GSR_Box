@@ -16,7 +16,8 @@ const BLOCKS = [
   [80, 10, 60, 90], [170, 10, 70, 88], [262, 10, 90, 70], [10, 130, 125, 50], [170, 128, 65, 30],
   [270, 92, 82, 62], [10, 200, 125, 40], [170, 186, 65, 54], [318, 214, 40, 26],
 ];
-const ROADS = ['M0 112 H360', 'M0 168 H360', 'M62 0 V240', 'M150 0 V240', 'M250 0 V240', 'M0 58 H360', 'M250 196 H360'];
+// roads run past the drawing so wide screens (map drawn centred, overflow visible) still look like a street map
+const ROADS = ['M-600 112 H960', 'M-600 168 H960', 'M62 -300 V540', 'M150 -300 V540', 'M250 -300 V540', 'M-600 58 H960', 'M250 196 H960', 'M-120 -300 V540', 'M480 -300 V540'];
 
 function pointAt(t) {
   let d = Math.min(Math.max(t, 0), 1) * TOTAL;
@@ -73,8 +74,9 @@ function TrackingMap({ order, height = 240 }) {
 
   return (
     <div className="cu-map" style={{ height }}>
-      <svg width="100%" height="100%" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" role="img" aria-label="Delivery route from the store to your address">
-        <rect x={0} y={0} width={W} height={H} fill="#EEF3EF" />
+      <svg width="100%" height="100%" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid meet" overflow="visible" role="img" aria-label="Delivery route from the store to your address">
+        <rect x={-600} y={-300} width={W + 1200} height={H + 600} fill="#EEF3EF" />
+        {[[-110, 10, 160, 90], [-110, 128, 160, 30], [370, 20, 100, 80], [370, 128, 100, 60], [-110, 186, 160, 54], [370, 210, 100, 40]].map(([x, y, w, h], i) => <rect key={'e' + i} x={x} y={y} width={w} height={h} rx={6} fill="#E3E9E5" />)}
         {BLOCKS.map(([x, y, w, h], i) => <rect key={i} x={x} y={y} width={w} height={h} rx={6} fill={i % 3 === 0 ? '#DCEBDD' : '#E3E9E5'} />)}
         {/* park + lake */}
         <rect x={270} y={20} width={70} height={48} rx={10} fill="#CDE7CF" />

@@ -93,12 +93,6 @@ export default function Home() {
       {/* green hero */}
       <section className="cu-hero">
         <div className="cu-wrap">
-          <button type="button" className="cu-hero-loc" onClick={() => nav.navigate('Addresses')}>
-            <Icon name="map-marker" size={20} color={colors.accent} />
-            <b>{address?.label ?? 'Set location'}</b>
-            <Icon name="chevron-down" size={20} />
-            <small>{address ? `${address.line}, ${address.area}` : 'Tap to add a delivery address'}</small>
-          </button>
           <Text variant="h1" as="h1" color="#fff" className="cu-hero-greet">
             {greeting}{userName ? `, ${userName.split(' ')[0]}` : ''} 👋
           </Text>

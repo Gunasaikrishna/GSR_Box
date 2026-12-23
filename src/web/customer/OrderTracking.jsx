@@ -131,7 +131,7 @@ export default function OrderTracking() {
           {/* map + status overlay */}
           {!ended ? (
             <div className="cu-map-wrap">
-              <TrackingMap order={order} height={260} />
+              <TrackingMap order={order} height={300} />
               <div className="cu-map-pill"><StatusPill status={order.status} /></div>
             </div>
           ) : null}
@@ -239,7 +239,7 @@ export default function OrderTracking() {
               <Text variant="caption" color={colors.textSecondary}>
                 {order.paymentMethod === 'cod'
                   ? order.paymentStatus === 'collected' ? 'Paid in cash on delivery' : 'Cash on delivery — keep exact change handy'
-                  : order.paymentStatus === 'refunded' ? 'Refund initiated to source' : `Paid online · ${order.razorpayPaymentId ?? ''}`}
+                  : order.paymentStatus === 'refunded' ? 'Refund initiated to source' : `Paid online${order.razorpayPaymentId ? ` · ${order.razorpayPaymentId}` : ''}`}
               </Text>
             </div>
           </Card>
@@ -263,7 +263,7 @@ export default function OrderTracking() {
 
       {showPlaced ? (
         <div className="cu-placed" role="status">
-          <span aria-hidden="true">🎉</span>
+          <span className="cu-placed-emoji" aria-hidden="true">🎉</span>
           <Text variant="h2" color="#fff">Order placed!</Text>
           <Text variant="caption" color="rgba(255,255,255,.85)" align="center">{order.storeName} will confirm your order shortly</Text>
         </div>
